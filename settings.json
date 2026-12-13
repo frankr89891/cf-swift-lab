@@ -1,0 +1,10 @@
+{
+  "project": "cf-swift-lab",
+  "tag": "c6ccebf88aee",
+  "stack": [
+    "wasm",
+    "flask",
+    "grpc"
+  ],
+  "topic": "self-hosting"
+}
